@@ -141,10 +141,207 @@
 // document.write("variable names should not be JS " + key +"<br>")
 
 
-// _________________________________________________________________CHAPTER #04 Started___________________________________
+// _________________________________________________________________CHAPTER #05 Started___________________________________
+
+// ______________________________________________________________________________Q1 & Q2 MATHS EXPRESSIONS
+
+//                                  addition
+
+
+// var num = 3
+// var num1 = 5
+// var sum = num +num1
+
+// document.write("addition of " + num + " + "+ num1 + " = " + sum  );
+
+//                              subtraction
+
+
+// var num = 8
+// var num1 = 4
+// var sub = num - num1
+
+// document.write("Subtraction of " + num +" - "+ num1 + " = " + sub  );
+
+
+//                          multiplication
+
+
+// var num = 2
+// var num1 = 5
+// var mul = num * num1
+
+// document.write("multiplication of " + num +" * "+ num1 + " = " + mul  );
+
+//                             division
+
+
+// var num = 8
+// var num1 = 2
+// var div = num / num1
+
+// document.write("division of " + num + " / " + num1 + " = " + div);
+
+//                                modulus
+
+// var num = 8
+// var num1 = 3
+// var mod = num / num1
+
+// document.write("modulus of " + num + " / " + num1 + " = " + mod + "<br>");
 
 
 
 
+
+// _________________________________________________________________________________________-Q3 
+
+// _______________________________________________-a: declare var
+
+// var num
+
+
+
+
+// _______________________________________________-b: show the value in browser
+
+// document.write("value after variable declaration is : "  + num + "." + "<br>")
+
+
+
+
+
+// _______________________________________________-C: initialiaze the variable with any num
+
+// var num = 5
+
+
+
+
+
+// _______________________________________________-d: show the value in your browser
+
+// document.write("initial value : " + num + "<br>")
+
+
+
+
+// _______________________________________________-e: increment the var
+
+// var num = 5
+// num++
+// console.log(num);
+
+
+// _______________________________________________-f: show the value of var
+
+
+// document.write("value after increment is : " + num + "<br>")
+
+
+// _______________________________________________-g: add 7 to the var
+
+// var add = num+7
+// console.log(add)
+
+
+// _______________________________________________-h: show value in browser
+
+// document.write("value after addition is : " + add + "<br>")
+
+
+
+// _______________________________________________-i: decrement the var
+
+// var num = 13
+// num--
+// console.log(num);
+
+
+// _______________________________________________-j: show decrement value in browser
+
+
+// document.write("value after decrement is : " + num + "<br>")
+
+
+
+// _______________________________________________-k: show the remainder after dividing var value by 3
+
+// var num = 9
+// var remainder = num % 3
+// console.log(remainder);
+
+
+// _______________________________________________-l: show in browser
+
+//  document.write("the remainder is : " + remainder + "<br>")
+
+
+
+
+
+// _______________________________________________________________Q4. calculate the cost of buying 5 movie tickets
+
+
+// var ticket = 600
+// var fiveTickets = ticket * 5
+// console.log(fiveTickets);
+
+
+// document.write("total cost to buy 5 tickets to a movie is " + fiveTickets +"PKR")
+
+
+// _______________________________________________________________Q5. show any table in browser
+
+
+
+// for(var i =1 ; i <= 10 ; i++){
+//     document.write( "5*" + i + "=" + i*5 + "<br>")
+// }
+
+
+//  _______________________________________________________________Q6. Temprature converter
+
+//                                                               Celsius to Fahrenheit
+
+// var celsius = 25;
+
+// var fahrenheit = (celsius * 9 / 5) + 32;
+
+// document.write(celsius + "°C is " + fahrenheit + "°F" + "<br>");
+
+
+//                                                               Fahrenheit to Celsius
+
+// var fahrenheitTemp = 70;
+
+// var celsiusTemp = (fahrenheitTemp - 32) * 5 / 9;
+
+// document.write(fahrenheitTemp + "°F is " + celsiusTemp + "°C");
+
+
+// _______________________________________________________________Q7. shopping cart check out details
+
+// var cusName = "FARHEEN"
+// var product = "ladies watch"
+// var quantity = 2
+// var price = 2000
+// var shippingCharges = 500
+// var totalCost = price * quantity + shippingCharges
+// console.log(totalCost);
+
+// document.write("<h2> SHOPPING CART CHECKOUT <h2> ")
+// document.write(" Customer Name :  " + cusName + "<br>" )
+// document.write(" Product :  " + product + "<br>")
+// document.write(" Quantity :  " + quantity + "<br>")
+// document.write(" Price :  " + price + "<br>")
+// document.write(" Shipping charges :  " + shippingCharges + "<br>")
+// document.write(" Total cost :  " + "Rs." + totalCost + "<br>")
+
+
+
+
+
+// __________________________________________________--THE END --_____________________________________________________
 
 
