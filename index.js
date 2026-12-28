@@ -126,19 +126,15 @@
 
 //  ______________________________________________________________________________________________________Q:3 browser work
 
-// var variable = "$my_1stvariable"
-// var special = "$"
-// var character = "_"
-// var names = "sensitive"
-// var key = "keywords"
+// document.write("<h2>Rules for naming JS variables</h2>");
 
+// document.write("Variable names can only contain letters, numbers, $ and _. For example $my_1stVariable" + "<br><br>");
 
+// document.write("Variables must begin with a letter, $ or _. For example $name, _name or name" + "<br><br>");
 
-// document.write("<h1> Rules for naming JS variables" + "<br>")
-// document.write(" variable names can only contain , numbers , " + special + " and " + character + "For example" + variable +"<br>" )
-// document.write("variable must begin with a letter " + special + "or " + character + "For example: " + "sana " +special +"name, " + character + "name or name" + "<br>")
-// document.write("variable names are case " + names +"<br>")
-// document.write("variable names should not be JS " + key +"<br>")
+// document.write("Variable names are case sensitive" + "<br><br>");
+
+// document.write("Variable names should not be JS keywords");
 
 
 // _________________________________________________________________CHAPTER #05 Started___________________________________
