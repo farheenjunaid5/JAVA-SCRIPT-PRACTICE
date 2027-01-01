@@ -318,21 +318,97 @@
 
 // _______________________________________________________________Q7. shopping cart check out details
 
-// var cusName = "FARHEEN"
-// var product = "ladies watch"
-// var quantity = 2
-// var price = 2000
-// var shippingCharges = 500
-// var totalCost = price * quantity + shippingCharges
+// var item1 = 650
+// var item2 = 100
+// var quantity1 = 3
+// var quantity2 = 7
+// var shippingCharges = 100
+// var totalCost = (item1 * quantity1)+(item2 * quantity2)+ shippingCharges ;
 // console.log(totalCost);
 
 // document.write("<h2> SHOPPING CART CHECKOUT <h2> ")
-// document.write(" Customer Name :  " + cusName + "<br>" )
-// document.write(" Product :  " + product + "<br>")
-// document.write(" Quantity :  " + quantity + "<br>")
-// document.write(" Price :  " + price + "<br>")
+// document.write(" Price of item 1 is " + item1 + "<br>" )
+// document.write(" Quantity of item 1 is " + quantity1 + "<br>")
+// document.write(" Price of item 2 is " + item2 + "<br>")
+// document.write(" Quantity of item 2 is " + quantity2 + "<br>")
 // document.write(" Shipping charges :  " + shippingCharges + "<br>")
-// document.write(" Total cost :  " + "Rs." + totalCost + "<br>")
+// document.write(" Shipping charges  " + "Rs." + shippingCharges + "<br>")
+// document.write(" Total cost of your order is " + "Rs." + totalCost + "<br>")
+
+
+// _____________________________________________________________________________Q.8 marksheet
+
+
+// var totalmarks = 980
+// var obtmarks = 804
+// var per = obtmarks / totalmarks *100
+
+// document.write("total marks : " + totalmarks + "<br>")
+// document.write("obtained marks : " + obtmarks + "<br>")
+// document.write("percentage : " + per + "<br>")
+
+
+// __________________________________________________________________________Q.9 convert currency in pkr rupees
+
+// var usDollar = 10;
+// var saudiRiyal = 25;
+// var totalPKR = (usDollar * 104.80) + (saudiRiyal * 28);
+
+// document.write("<h2> CURRENCY IN PKR <h2> ")
+// document.write(" total currency in pkr : " + totalPKR)
+
+
+// ___________________________________________________________________________Q.10 arithmatic calculations
+
+// var num = 10
+// var result = ((num+5)*12)/2;
+// document.write(result)
+
+
+// _________________________________________________________________________Q.11 AGE CALCULATOR
+
+// var curYear = 2027
+// var birthYear = 1999
+
+// var age = curYear - birthYear;
+
+// document.write("current year : " + curYear + "<br>")
+// document.write("birth year : " + birthYear + "<br>")
+// document.write("your age is : " + age + "<br>")
+
+
+// __________________________________________________________________________-Q.12 CaLCULATE PROP OF CIRCLE 
+
+// var radius = 20;
+
+// var circumference = 2 * 3.142 * radius;
+
+// var area = 3.142 * radius * radius;
+
+// document.write("<h1>The Geometrizer</h1>");
+
+// document.write("Radius of a circle: " + radius + "<br>");
+
+// document.write("The circumference is: " + circumference + "<br>");
+
+// document.write("The area is: " + area);
+
+
+// __________________________________________________________________________Q.13 LIFE TIME SUPPLY CALCULATOR 
+
+// var favouriteSnack = "chocolate chip";
+// var currentAge = 15;
+// var maxAge = 65;
+// var amountPerDay = 3;
+// var total = (maxAge - currentAge) * amountPerDay;
+
+
+// document.write("<h1> The Lifetime Supply Calculator </h1>");
+// document.write("Favourite Snack : " + favouriteSnack + "<br>");
+// document.write("Current age : " + currentAge + "<br>");
+// document.write("Estimated maximum age : " + maxAge + "<br>");
+// document.write("Amount of snacks per day : " + amountPerDay + "<br>");
+// document.write("You will need " + total + " " + favouriteSnack + " to last you until the ripe old age of " + maxAge);
 
 
 
